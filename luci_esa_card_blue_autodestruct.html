@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESA Card - Luci</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0a3d62;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Circle_of_12_Golden_Stars.svg/1024px-Circle_of_12_Golden_Stars.svg.png');
+      background-repeat: no-repeat;
+      background-position: center top 40px;
+      background-size: 120px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 0.08);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+      max-width: 700px;
+      margin: 100px auto;
+    }
+
+    h1 {
+      color: gold;
+      font-size: 1.4em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 0.95em;
+      margin: 5px 0;
+    }
+
+    .lang {
+      margin-top: 20px;
+    }
+
+    .lang-title {
+      font-weight: bold;
+      color: gold;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+  </style>
+  <script>
+    setTimeout(() => {
+      document.body.innerHTML = "<h1 style='color: white; padding-top:50vh;'>This page has expired.</h1>";
+      window.history.pushState({}, "", "/expired");
+    }, 15000);
+
+    window.onbeforeunload = function () {
+      return "This page has expired.";
+    };
+  </script>
+</head>
+<body>
+  <div class="card">
+    <h1>Official ESA Digital Identification - For exclusive use by the holder.</h1>
+    <p><strong>Animal Name:</strong> Luci</p>
+    <p><strong>Breed:</strong> Russkiy Toy Terrier</p>
+    <p><strong>Birthdate:</strong> 06.03.2020</p>
+    <p><strong>Identification Number:</strong> DEU-092345672X</p>
+    <p><strong>Chip-ID:</strong> 276098106857421</p>
+    <p><strong>Owner:</strong> Katherine Bieber</p>
+    <p><strong>Diagnosis:</strong> Emotional stabilization needed</p>
+
+    <div class="lang">
+      <div class="lang-title">Deutsch</div>
+      <p>Luci begleitet ihre Besitzerin als emotionaler Beistand im Rahmen einer therapeutischen Empfehlung.</p>
+      <p>Ihre Präsenz wurde als unterstützend und stabilisierend erkannt.</p>
+      <p>Wir danken Ihnen für Ihre Kooperation und Ihr respektvolles Verhalten gegenüber der Trägerin.</p>
+      <p>Dies hilft, Eskalationen zu vermeiden – und möglicherweise einen Anruf beim Notarzt.</p>
+    </div>
+
+    <div class="lang">
+      <div class="lang-title">English</div>
+      <p>Luci accompanies her guardian as emotional support as part of a therapeutic recommendation.</p>
+      <p>Her presence has been recognized as supportive and stabilizing.</p>
+      <p>We appreciate your cooperation and respectful interaction with the holder.</p>
+      <p>This helps prevent emotional escalations – and maybe even a call to emergency services.</p>
+    </div>
+
+    <div class="lang">
+      <div class="lang-title">Español</div>
+      <p>Luci acompaña emocionalmente a su humana como parte de una recomendación terapéutica.</p>
+      <p>Su presencia ha sido reconocida como apoyo estabilizador.</p>
+      <p>Agradecemos su cooperación y trato respetuoso hacia la portadora.</p>
+      <p>Esto ayuda a evitar colapsos emocionales... y quizá una llamada al médico de emergencia.</p>
+    </div>
+
+    <p style="margin-top: 20px; color: gold;">Official ESA Digital Identification - For exclusive use by the holder.</p>
+  </div>
+</body>
+</html>
